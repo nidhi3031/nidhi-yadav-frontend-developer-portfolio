@@ -1,0 +1,8 @@
+
+# Netlify configuration for Next.js portfolio
+
+[build]
+  command = "npm run build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

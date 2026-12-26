@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-snow font-sans text-night antialiased; overflow-x: clip; }
+:focus-visible { outline: 2px solid #ff4d14; outline-offset: 4px; }
+section[id] { scroll-margin-top: 4rem; }
+.big { @apply font-display font-bold; letter-spacing: -0.035em; line-height: 1; }
+.reel { animation: roll 45s linear infinite; }
+.roll { animation: roll 28s linear infinite; }
+@keyframes roll { to { transform: translateX(-50%); } }
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .track { flex-direction: row; width: max-content; }
+  .track > * { width: 56vw; max-width: calc((100vh - 20rem) * 1.6); }
+}
+@media (prefers-reduced-motion: reduce) { .roll, .reel { animation: none; } }
