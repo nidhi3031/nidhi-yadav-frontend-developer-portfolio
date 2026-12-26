@@ -1,6 +1,3 @@
-
-# Netlify configuration for Next.js portfolio
-
 [build]
   command = "npm run build"
 
